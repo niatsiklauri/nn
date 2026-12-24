@@ -1,0 +1,4580 @@
+[
+  {
+    "id": 1,
+    "genre": "legal",
+    "text": "მოსარჩელემ სარჩელი წარადგინა სასამართლოში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მოსარჩელემ",
+        "lemma": "მოსარჩელე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "სარჩელი",
+        "lemma": "სარჩელი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "წარადგინა",
+        "lemma": "წარადგინა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სასამართლოში",
+        "lemma": "სასამართლოში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "genre": "legal",
+    "text": "კანონი ძალაში შედის გამოქვეყნებისთანავე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კანონი",
+        "lemma": "კანონი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ძალაში",
+        "lemma": "ძალაში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "შედის",
+        "lemma": "შედის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "გამოქვეყნებისთანავე",
+        "lemma": "გამოქვეყნებისთანავე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "genre": "legal",
+    "text": "მხარეებმა ხელშეკრულება გააფორმეს გუშინ.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მხარეებმა",
+        "lemma": "მხარე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "PL",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ხელშეკრულება",
+        "lemma": "ხელშეკრულება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გააფორმეს",
+        "lemma": "გააფორმეს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "გუშინ",
+        "lemma": "გუშინ",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "genre": "legal",
+    "text": "სასამართლომ დააკმაყოფილა მოთხოვნა სრულად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სასამართლომ",
+        "lemma": "სასამართლო",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დააკმაყოფილა",
+        "lemma": "დააკმაყოფილა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მოთხოვნა",
+        "lemma": "მოთხოვნა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სრულად",
+        "lemma": "სრულად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "genre": "legal",
+    "text": "ბრალდებულმა ჩვენება მისცა პროცესზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ბრალდებულმა",
+        "lemma": "ბრალდებული",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ჩვენება",
+        "lemma": "ჩვენება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მისცა",
+        "lemma": "მისცა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "პროცესზე",
+        "lemma": "პროცესზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "genre": "legal",
+    "text": "მუხლი ადგენს პასუხისმგებლობის ზომას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მუხლი",
+        "lemma": "მუხლი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ადგენს",
+        "lemma": "ადგენს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "პასუხისმგებლობის",
+        "lemma": "პასუხისმგებლობის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ზომას",
+        "lemma": "ზომას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "genre": "legal",
+    "text": "ადვოკატმა შუამდგომლობა დააყენა სხდომაზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ადვოკატმა",
+        "lemma": "ადვოკატი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შუამდგომლობა",
+        "lemma": "შუამდგომლობა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დააყენა",
+        "lemma": "დააყენა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სხდომაზე",
+        "lemma": "სხდომაზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "genre": "legal",
+    "text": "მოწმემ სიმართლე თქვა მოსამართლის წინაშე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მოწმემ",
+        "lemma": "მოწმე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "სიმართლე",
+        "lemma": "სიმართლე",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "თქვა",
+        "lemma": "თქვა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "მოსამართლის",
+        "lemma": "მოსამართლის",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "წინაშე",
+        "lemma": "წინაშე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "genre": "legal",
+    "text": "კონსტიტუცია იცავს ადამიანის უფლებებს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კონსტიტუცია",
+        "lemma": "კონსტიტუცია",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "იცავს",
+        "lemma": "იცავს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ადამიანის",
+        "lemma": "ადამიანის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "უფლებებს",
+        "lemma": "უფლებებს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "genre": "legal",
+    "text": "პროკურორმა მტკიცებულებები წარმოადგინა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "პროკურორმა",
+        "lemma": "პროკურორი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მტკიცებულებები",
+        "lemma": "მტკიცებულებები",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "წარმოადგინა",
+        "lemma": "წარმოადგინა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "genre": "legal",
+    "text": "გადაწყვეტილება გასაჩივრდება ათი დღის ვადაში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "გადაწყვეტილება",
+        "lemma": "გადაწყვეტილება",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გასაჩივრდება",
+        "lemma": "გასაჩივრდება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ათი",
+        "lemma": "ათი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დღის",
+        "lemma": "დღის",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "ვადაში",
+        "lemma": "ვადაში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "genre": "legal",
+    "text": "ნოტარიუსმა დოკუმენტი დაამოწმა ბეჭდით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ნოტარიუსმა",
+        "lemma": "ნოტარიუსი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დოკუმენტი",
+        "lemma": "დოკუმენტი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დაამოწმა",
+        "lemma": "დაამოწმა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ბეჭდით",
+        "lemma": "ბეჭდით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "genre": "legal",
+    "text": "კომპანიამ გადაიხადა ჯარიმა დროულად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კომპანიამ",
+        "lemma": "კომპანია",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გადაიხადა",
+        "lemma": "გადაიხადა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ჯარიმა",
+        "lemma": "ჯარიმა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დროულად",
+        "lemma": "დროულად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "genre": "legal",
+    "text": "დამსაქმებელმა თანამშრომელს ხელფასი ჩაურიცხა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "დამსაქმებელმა",
+        "lemma": "დამსაქმებელი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "თანამშრომელს",
+        "lemma": "თანამშრომელს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ხელფასი",
+        "lemma": "ხელფასი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ჩაურიცხა",
+        "lemma": "ჩაურიცხა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "genre": "legal",
+    "text": "მეიჯარემ ქონება გადასცა მოიჯარეს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მეიჯარემ",
+        "lemma": "მეიჯარე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ქონება",
+        "lemma": "ქონება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გადასცა",
+        "lemma": "გადასცა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "მოიჯარეს",
+        "lemma": "მოიჯარეს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "genre": "legal",
+    "text": "პარლამენტმა ცვლილება მიიღო კანონში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "პარლამენტმა",
+        "lemma": "პარლამენტი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ცვლილება",
+        "lemma": "ცვლილება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მიიღო",
+        "lemma": "მიიღო",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კანონში",
+        "lemma": "კანონში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "genre": "legal",
+    "text": "მოსამართლემ განაჩენი გამოაცხადა დარბაზში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მოსამართლემ",
+        "lemma": "მოსამართლე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "განაჩენი",
+        "lemma": "განაჩენი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გამოაცხადა",
+        "lemma": "გამოაცხადა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დარბაზში",
+        "lemma": "დარბაზში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "genre": "legal",
+    "text": "მოქალაქემ განცხადება დაწერა რეესტრში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მოქალაქემ",
+        "lemma": "მოქალაქე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "განცხადება",
+        "lemma": "განცხადება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დაწერა",
+        "lemma": "დაწერა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "რეესტრში",
+        "lemma": "რეესტრში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "genre": "legal",
+    "text": "ვადის გასვლა იწვევს უფლების შეწყვეტას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ვადის",
+        "lemma": "ვადა",
+        "pos": "NOUN",
+        "case": "GEN",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გასვლა",
+        "lemma": "გასვლა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "იწვევს",
+        "lemma": "იწვევს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "უფლების",
+        "lemma": "უფლების",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "შეწყვეტას",
+        "lemma": "შეწყვეტას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "genre": "legal",
+    "text": "ხელშეკრულება ბათილად იქნა ცნობილი.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ხელშეკრულება",
+        "lemma": "ხელშეკრულება",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ბათილად",
+        "lemma": "ბათილად",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "იქნა",
+        "lemma": "იქნა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ცნობილი",
+        "lemma": "ცნობილი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "genre": "legal",
+    "text": "კრედიტორმა მოითხოვა ვალის დაბრუნება.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კრედიტორმა",
+        "lemma": "კრედიტორი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მოითხოვა",
+        "lemma": "მოითხოვა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ვალის",
+        "lemma": "ვალის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დაბრუნება",
+        "lemma": "დაბრუნება",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "genre": "legal",
+    "text": "მოვალემ თანხა დაფარა ნაწილობრივ.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მოვალემ",
+        "lemma": "მოვალე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "თანხა",
+        "lemma": "თანხა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დაფარა",
+        "lemma": "დაფარა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ნაწილობრივ",
+        "lemma": "ნაწილობრივ",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "genre": "legal",
+    "text": "აქტი ძალადაკარგულად გამოცხადდა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "აქტი",
+        "lemma": "აქტი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ძალადაკარგულად",
+        "lemma": "ძალადაკარგულად",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გამოცხადდა",
+        "lemma": "გამოცხადდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "genre": "legal",
+    "text": "სამინისტრომ ბრძანება გამოსცა გუშინ.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სამინისტრომ",
+        "lemma": "სამინისტრო",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ბრძანება",
+        "lemma": "ბრძანება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გამოსცა",
+        "lemma": "გამოსცა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "გუშინ",
+        "lemma": "გუშინ",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "genre": "legal",
+    "text": "სახელმწიფო უზრუნველყოფს წესრიგს ქვეყანაში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სახელმწიფო",
+        "lemma": "სახელმწიფო",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "უზრუნველყოფს",
+        "lemma": "უზრუნველყოფს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "წესრიგს",
+        "lemma": "წესრიგს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ქვეყანაში",
+        "lemma": "ქვეყანაში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "genre": "legal",
+    "text": "მესაკუთრემ მიწა გაყიდა კანონიერად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მესაკუთრემ",
+        "lemma": "მესაკუთრე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მიწა",
+        "lemma": "მიწა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გაყიდა",
+        "lemma": "გაყიდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კანონიერად",
+        "lemma": "კანონიერად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "genre": "legal",
+    "text": "სააპელაციო სასამართლომ ძალაში დატოვა განაჩენი.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სააპელაციო",
+        "lemma": "სასამართლო",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "სასამართლომ",
+        "lemma": "სასამართლომ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ძალაში",
+        "lemma": "ძალაში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დატოვა",
+        "lemma": "დატოვა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "განაჩენი",
+        "lemma": "განაჩენი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "genre": "legal",
+    "text": "ექსპერტმა დასკვნა მოამზადა საქმეზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ექსპერტმა",
+        "lemma": "ექსპერტი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დასკვნა",
+        "lemma": "დასკვნა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მოამზადა",
+        "lemma": "მოამზადა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "საქმეზე",
+        "lemma": "საქმეზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "genre": "legal",
+    "text": "იურისტმა კონსულტაცია გაუწია კლიენტს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "იურისტმა",
+        "lemma": "იურისტი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "კონსულტაცია",
+        "lemma": "კონსულტაცია",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გაუწია",
+        "lemma": "გაუწია",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კლიენტს",
+        "lemma": "კლიენტს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "genre": "legal",
+    "text": "დავა გადაწყდა მორიგებით სასამართლოში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "დავა",
+        "lemma": "დავა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გადაწყდა",
+        "lemma": "გადაწყდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მორიგებით",
+        "lemma": "მორიგებით",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სასამართლოში",
+        "lemma": "სასამართლოში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "genre": "legal",
+    "text": "რეგულაცია ეხება საბანკო სექტორს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "რეგულაცია",
+        "lemma": "რეგულაცია",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ეხება",
+        "lemma": "ეხება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "საბანკო",
+        "lemma": "საბანკო",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სექტორს",
+        "lemma": "სექტორს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "genre": "legal",
+    "text": "მარეგულირებელმა ლიცენზია გასცა კომპანიაზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მარეგულირებელმა",
+        "lemma": "მარეგულირებელი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ლიცენზია",
+        "lemma": "ლიცენზია",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გასცა",
+        "lemma": "გასცა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კომპანიაზე",
+        "lemma": "კომპანიაზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "genre": "legal",
+    "text": "ოქმი შედგა ადგილზე დათვალიერებისას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ოქმი",
+        "lemma": "ოქმი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შედგა",
+        "lemma": "შედგა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ადგილზე",
+        "lemma": "ადგილზე",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დათვალიერებისას",
+        "lemma": "დათვალიერებისას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "genre": "legal",
+    "text": "დამნაშავემ აღიარა ჩადენილი ქმედება.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "დამნაშავემ",
+        "lemma": "დამნაშავე",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "აღიარა",
+        "lemma": "აღიარა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ჩადენილი",
+        "lemma": "ჩადენილი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ქმედება",
+        "lemma": "ქმედება",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "genre": "legal",
+    "text": "სანქცია გავრცელდა დამრღვევ სუბიექტზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სანქცია",
+        "lemma": "სანქცია",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გავრცელდა",
+        "lemma": "გავრცელდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დამრღვევ",
+        "lemma": "დამრღვევ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სუბიექტზე",
+        "lemma": "სუბიექტზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "genre": "scientific",
+    "text": "ალგორითმი ამუშავებს მონაცემებს სწრაფად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ალგორითმი",
+        "lemma": "ალგორითმი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ამუშავებს",
+        "lemma": "ამუშავებს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მონაცემებს",
+        "lemma": "მონაცემებს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სწრაფად",
+        "lemma": "სწრაფად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "genre": "scientific",
+    "text": "მკვლევარმა ექსპერიმენტი ჩაატარა ლაბორატორიაში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მკვლევარმა",
+        "lemma": "მკვლევარი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ექსპერიმენტი",
+        "lemma": "ექსპერიმენტი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ჩაატარა",
+        "lemma": "ჩაატარა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ლაბორატორიაში",
+        "lemma": "ლაბორატორიაში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "genre": "scientific",
+    "text": "ნეირონულმა ქსელმა ისწავლა კანონზომიერება.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ნეირონულმა",
+        "lemma": "ქსელი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ქსელმა",
+        "lemma": "ქსელმა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ისწავლა",
+        "lemma": "ისწავლა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კანონზომიერება",
+        "lemma": "კანონზომიერება",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "genre": "scientific",
+    "text": "ფუნქცია იღებს უწყვეტ მნიშვნელობებს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ფუნქცია",
+        "lemma": "ფუნქცია",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "იღებს",
+        "lemma": "იღებს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "უწყვეტ",
+        "lemma": "უწყვეტ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "მნიშვნელობებს",
+        "lemma": "მნიშვნელობებს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "genre": "scientific",
+    "text": "ავტომატმა ამოიცნო რეგულარული ენა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ავტომატმა",
+        "lemma": "ავტომატი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ამოიცნო",
+        "lemma": "ამოიცნო",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "რეგულარული",
+        "lemma": "რეგულარული",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ენა",
+        "lemma": "ენა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "genre": "scientific",
+    "text": "სისტემამ გააანალიზა ქართული ტექსტი.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სისტემამ",
+        "lemma": "სისტემა",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გააანალიზა",
+        "lemma": "გააანალიზა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ქართული",
+        "lemma": "ქართული",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ტექსტი",
+        "lemma": "ტექსტი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "genre": "scientific",
+    "text": "ვექტორი წარმოადგენს სიტყვის სემანტიკას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ვექტორი",
+        "lemma": "ვექტორი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "წარმოადგენს",
+        "lemma": "წარმოადგენს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "სიტყვის",
+        "lemma": "სიტყვის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სემანტიკას",
+        "lemma": "სემანტიკას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "genre": "scientific",
+    "text": "მატრიცა შეიცავს ალბათურ წონებს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მატრიცა",
+        "lemma": "მატრიცა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შეიცავს",
+        "lemma": "შეიცავს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ალბათურ",
+        "lemma": "ალბათურ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "წონებს",
+        "lemma": "წონებს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "genre": "scientific",
+    "text": "მოდელმა აჩვენა მაღალი სიზუსტე ტესტზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მოდელმა",
+        "lemma": "მოდელი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "აჩვენა",
+        "lemma": "აჩვენა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მაღალი",
+        "lemma": "მაღალი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სიზუსტე",
+        "lemma": "სიზუსტე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "ტესტზე",
+        "lemma": "ტესტზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "genre": "scientific",
+    "text": "თეორემა მტკიცდება მათემატიკური ინდუქციით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "თეორემა",
+        "lemma": "თეორემა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მტკიცდება",
+        "lemma": "მტკიცდება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მათემატიკური",
+        "lemma": "მათემატიკური",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ინდუქციით",
+        "lemma": "ინდუქციით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "genre": "scientific",
+    "text": "პროგრამამ დაითვალა სიხშირეები კორპუსში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "პროგრამამ",
+        "lemma": "პროგრამა",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დაითვალა",
+        "lemma": "დაითვალა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "სიხშირეები",
+        "lemma": "სიხშირეები",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კორპუსში",
+        "lemma": "კორპუსში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "genre": "scientific",
+    "text": "გრადიენტი მიუთითებს ზრდის მიმართულებას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "გრადიენტი",
+        "lemma": "გრადიენტი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მიუთითებს",
+        "lemma": "მიუთითებს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ზრდის",
+        "lemma": "ზრდის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "მიმართულებას",
+        "lemma": "მიმართულებას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "genre": "scientific",
+    "text": "სენსორმა დააფიქსირა ტემპერატურის ცვლილება.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სენსორმა",
+        "lemma": "სენსორი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დააფიქსირა",
+        "lemma": "დააფიქსირა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ტემპერატურის",
+        "lemma": "ტემპერატურის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ცვლილება",
+        "lemma": "ცვლილება",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "genre": "scientific",
+    "text": "კომპიუტერმა შეასრულა რთული გამოთვლა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კომპიუტერმა",
+        "lemma": "კომპიუტერი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შეასრულა",
+        "lemma": "შეასრულა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "რთული",
+        "lemma": "რთული",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "გამოთვლა",
+        "lemma": "გამოთვლა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "genre": "scientific",
+    "text": "ენერგია ინახება ჩაკეტილ სისტემაში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ენერგია",
+        "lemma": "ენერგია",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ინახება",
+        "lemma": "ინახება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ჩაკეტილ",
+        "lemma": "ჩაკეტილ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სისტემაში",
+        "lemma": "სისტემაში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "genre": "scientific",
+    "text": "მოლეკულა შედგება ატომებისგან.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მოლეკულა",
+        "lemma": "მოლეკულა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შედგება",
+        "lemma": "შედგება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ატომებისგან",
+        "lemma": "ატომებისგან",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "genre": "scientific",
+    "text": "პროცესორმა დაამუშავა ინსტრუქციები.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "პროცესორმა",
+        "lemma": "პროცესორი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დაამუშავა",
+        "lemma": "დაამუშავა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ინსტრუქციები",
+        "lemma": "ინსტრუქციები",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "genre": "scientific",
+    "text": "მონაცემთა ბაზა ინახავს ჩანაწერებს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მონაცემთა",
+        "lemma": "ბაზა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ბაზა",
+        "lemma": "ბაზა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ინახავს",
+        "lemma": "ინახავს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ჩანაწერებს",
+        "lemma": "ჩანაწერებს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "genre": "scientific",
+    "text": "მეთოდმა შეამცირა გამოთვლითი სირთულე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მეთოდმა",
+        "lemma": "მეთოდი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შეამცირა",
+        "lemma": "შეამცირა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გამოთვლითი",
+        "lemma": "გამოთვლითი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სირთულე",
+        "lemma": "სირთულე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "genre": "scientific",
+    "text": "გრაფი შედგება წვეროებისა და წიბოებისგან.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "გრაფი",
+        "lemma": "გრაფი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შედგება",
+        "lemma": "შედგება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "წვეროებისა",
+        "lemma": "წვეროებისა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "და",
+        "lemma": "და",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "წიბოებისგან",
+        "lemma": "წიბოებისგან",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "genre": "scientific",
+    "text": "ანალიზმა გამოავლინა მნიშვნელოვანი კორელაცია.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ანალიზმა",
+        "lemma": "ანალიზი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გამოავლინა",
+        "lemma": "გამოავლინა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მნიშვნელოვანი",
+        "lemma": "მნიშვნელოვანი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კორელაცია",
+        "lemma": "კორელაცია",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "genre": "scientific",
+    "text": "პარამეტრი განსაზღვრავს მოდელის ქცევას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "პარამეტრი",
+        "lemma": "პარამეტრი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "განსაზღვრავს",
+        "lemma": "განსაზღვრავს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მოდელის",
+        "lemma": "მოდელის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ქცევას",
+        "lemma": "ქცევას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "genre": "scientific",
+    "text": "სიმულაციამ დაადასტურა თეორიული ჰიპოთეზა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სიმულაციამ",
+        "lemma": "სიმულაცია",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დაადასტურა",
+        "lemma": "დაადასტურა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "თეორიული",
+        "lemma": "თეორიული",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ჰიპოთეზა",
+        "lemma": "ჰიპოთეზა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "genre": "scientific",
+    "text": "ტალღა ვრცელდება ვაკუუმში სინათლის სიჩქარით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ტალღა",
+        "lemma": "ტალღა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ვრცელდება",
+        "lemma": "ვრცელდება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ვაკუუმში",
+        "lemma": "ვაკუუმში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სინათლის",
+        "lemma": "სინათლის",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "სიჩქარით",
+        "lemma": "სიჩქარით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "genre": "scientific",
+    "text": "უჯრედი იყოფა მიტოზის გზით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "უჯრედი",
+        "lemma": "უჯრედი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "იყოფა",
+        "lemma": "იყოფა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მიტოზის",
+        "lemma": "მიტოზის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "გზით",
+        "lemma": "გზით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "genre": "scientific",
+    "text": "კატალიზატორმა დააჩქარა ქიმიური რეაქცია.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კატალიზატორმა",
+        "lemma": "კატალიზატორი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დააჩქარა",
+        "lemma": "დააჩქარა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ქიმიური",
+        "lemma": "ქიმიური",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "რეაქცია",
+        "lemma": "რეაქცია",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "genre": "scientific",
+    "text": "სპექტრმა აჩვენა სიგნალის სიხშირე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სპექტრმა",
+        "lemma": "სპექტრი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "აჩვენა",
+        "lemma": "აჩვენა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "სიგნალის",
+        "lemma": "სიგნალის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სიხშირე",
+        "lemma": "სიხშირე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "genre": "scientific",
+    "text": "ფილტრმა გაწმინდა აკუსტიკური ხმაური.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ფილტრმა",
+        "lemma": "ფილტრი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გაწმინდა",
+        "lemma": "გაწმინდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "აკუსტიკური",
+        "lemma": "აკუსტიკური",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ხმაური",
+        "lemma": "ხმაური",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "genre": "scientific",
+    "text": "ლოგიკა სწავლობს სწორი მსჯელობის წესებს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ლოგიკა",
+        "lemma": "ლოგიკა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "სწავლობს",
+        "lemma": "სწავლობს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "სწორი",
+        "lemma": "სწორი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "მსჯელობის",
+        "lemma": "მსჯელობის",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "წესებს",
+        "lemma": "წესებს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "genre": "scientific",
+    "text": "პრედიკატი გამოხატავს ობიექტის თვისებას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "პრედიკატი",
+        "lemma": "პრედიკატი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გამოხატავს",
+        "lemma": "გამოხატავს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ობიექტის",
+        "lemma": "ობიექტის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "თვისებას",
+        "lemma": "თვისებას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "genre": "scientific",
+    "text": "კვანტორი განაზოგადებს დებულებას სიმრავლეზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კვანტორი",
+        "lemma": "კვანტორი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "განაზოგადებს",
+        "lemma": "განაზოგადებს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დებულებას",
+        "lemma": "დებულებას",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სიმრავლეზე",
+        "lemma": "სიმრავლეზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "genre": "scientific",
+    "text": "სინთეზატორმა წარმოთქვა ქართული ფრაზა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სინთეზატორმა",
+        "lemma": "სინთეზატორი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "წარმოთქვა",
+        "lemma": "წარმოთქვა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ქართული",
+        "lemma": "ქართული",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ფრაზა",
+        "lemma": "ფრაზა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "genre": "scientific",
+    "text": "კორპუსი მოიცავს ანოტირებულ წინადადებებს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კორპუსი",
+        "lemma": "კორპუსი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მოიცავს",
+        "lemma": "მოიცავს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ანოტირებულ",
+        "lemma": "ანოტირებულ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "წინადადებებს",
+        "lemma": "წინადადებებს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "genre": "scientific",
+    "text": "ლექსიკონმა განსაზღვრა სიტყვის მნიშვნელობა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ლექსიკონმა",
+        "lemma": "ლექსიკონი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "განსაზღვრა",
+        "lemma": "განსაზღვრა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "სიტყვის",
+        "lemma": "სიტყვის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "მნიშვნელობა",
+        "lemma": "მნიშვნელობა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "genre": "scientific",
+    "text": "ინდექსმა დააჩქარა ტექსტის ძიება.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ინდექსმა",
+        "lemma": "ინდექსი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დააჩქარა",
+        "lemma": "დააჩქარა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ტექსტის",
+        "lemma": "ტექსტის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ძიება",
+        "lemma": "ძიება",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "genre": "conversational",
+    "text": "გიორგიმ წიგნი წაიკითხა ბიბლიოთეკაში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "გიორგიმ",
+        "lemma": "გიორგი",
+        "pos": "PROPN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "წიგნი",
+        "lemma": "წიგნი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "წაიკითხა",
+        "lemma": "წაიკითხა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ბიბლიოთეკაში",
+        "lemma": "ბიბლიოთეკაში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "genre": "conversational",
+    "text": "მეგობრები შეხვდნენ კაფეში საღამოს.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მეგობრები",
+        "lemma": "მეგობარი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "PL",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შეხვდნენ",
+        "lemma": "შეხვდნენ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "კაფეში",
+        "lemma": "კაფეში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "საღამოს",
+        "lemma": "საღამოს",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "genre": "conversational",
+    "text": "ნინომ წერილი მისწერა დედას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ნინომ",
+        "lemma": "ნინო",
+        "pos": "PROPN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "წერილი",
+        "lemma": "წერილი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მისწერა",
+        "lemma": "მისწერა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დედას",
+        "lemma": "დედას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "genre": "conversational",
+    "text": "ბავშვები თამაშობენ ეზოში მხიარულად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ბავშვები",
+        "lemma": "ბავშვი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "PL",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "თამაშობენ",
+        "lemma": "თამაშობენ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ეზოში",
+        "lemma": "ეზოში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "მხიარულად",
+        "lemma": "მხიარულად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "genre": "conversational",
+    "text": "მასწავლებელმა ახსნა ახალი გაკვეთილი.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მასწავლებელმა",
+        "lemma": "მასწავლებელი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ახსნა",
+        "lemma": "ახსნა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ახალი",
+        "lemma": "ახალი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "გაკვეთილი",
+        "lemma": "გაკვეთილი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "genre": "conversational",
+    "text": "სტუდენტმა გამოცდა ჩააბარა წარმატებით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "სტუდენტმა",
+        "lemma": "სტუდენტი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გამოცდა",
+        "lemma": "გამოცდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ჩააბარა",
+        "lemma": "ჩააბარა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "წარმატებით",
+        "lemma": "წარმატებით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "genre": "conversational",
+    "text": "წვიმა მოდის დილიდან თბილისში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "წვიმა",
+        "lemma": "წვიმა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მოდის",
+        "lemma": "მოდის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დილიდან",
+        "lemma": "დილიდან",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "თბილისში",
+        "lemma": "თბილისში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "genre": "conversational",
+    "text": "მზე ანათებს ცაზე კაშკაშად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მზე",
+        "lemma": "მზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ანათებს",
+        "lemma": "ანათებს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ცაზე",
+        "lemma": "ცაზე",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კაშკაშად",
+        "lemma": "კაშკაშად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "genre": "conversational",
+    "text": "მე მიყვარს ქართული ლიტერატურა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მე",
+        "lemma": "მე",
+        "pos": "PRON",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მიყვარს",
+        "lemma": "მიყვარს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ქართული",
+        "lemma": "ქართული",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ლიტერატურა",
+        "lemma": "ლიტერატურა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "genre": "conversational",
+    "text": "შენ კარგად ასრულებ დავალებას.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "შენ",
+        "lemma": "შენ",
+        "pos": "PRON",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "კარგად",
+        "lemma": "კარგად",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ასრულებ",
+        "lemma": "ასრულებ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დავალებას",
+        "lemma": "დავალებას",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "genre": "conversational",
+    "text": "ისინი მიდიან უნივერსიტეტში ყოველდღე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ისინი",
+        "lemma": "ისინი",
+        "pos": "PRON",
+        "case": "NOM",
+        "number": "PL",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მიდიან",
+        "lemma": "მიდიან",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "უნივერსიტეტში",
+        "lemma": "უნივერსიტეტში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ყოველდღე",
+        "lemma": "ყოველდღე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "genre": "conversational",
+    "text": "მან მითხრა საინტერესო ამბავი.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მან",
+        "lemma": "ის",
+        "pos": "PRON",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მითხრა",
+        "lemma": "მითხრა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "საინტერესო",
+        "lemma": "საინტერესო",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ამბავი",
+        "lemma": "ამბავი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "genre": "conversational",
+    "text": "ჩვენ ვისწავლეთ პროგრამირება კურსზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ჩვენ",
+        "lemma": "ჩვენ",
+        "pos": "PRON",
+        "case": "ERG",
+        "number": "PL",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ვისწავლეთ",
+        "lemma": "ვისწავლეთ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "პროგრამირება",
+        "lemma": "პროგრამირება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "კურსზე",
+        "lemma": "კურსზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "genre": "conversational",
+    "text": "ექიმმა პაციენტი გასინჯა ყურადღებით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ექიმმა",
+        "lemma": "ექიმი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "პაციენტი",
+        "lemma": "პაციენტი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გასინჯა",
+        "lemma": "გასინჯა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ყურადღებით",
+        "lemma": "ყურადღებით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "genre": "conversational",
+    "text": "მძღოლმა მანქანა გააჩერა სადგომზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მძღოლმა",
+        "lemma": "მძღოლი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მანქანა",
+        "lemma": "მანქანა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გააჩერა",
+        "lemma": "გააჩერა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სადგომზე",
+        "lemma": "სადგომზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "genre": "conversational",
+    "text": "მზარეულმა გემრიელი სადილი მოამზადა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მზარეულმა",
+        "lemma": "მზარეული",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გემრიელი",
+        "lemma": "გემრიელი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "სადილი",
+        "lemma": "სადილი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "მოამზადა",
+        "lemma": "მოამზადა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "genre": "conversational",
+    "text": "მხატვარმა სურათი დახატა ზეთის საღებავით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მხატვარმა",
+        "lemma": "მხატვარი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "სურათი",
+        "lemma": "სურათი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დახატა",
+        "lemma": "დახატა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ზეთის",
+        "lemma": "ზეთის",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "საღებავით",
+        "lemma": "საღებავით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "genre": "conversational",
+    "text": "მუსიკოსმა კონცერტი გამართა თეატრში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მუსიკოსმა",
+        "lemma": "მუსიკოსი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "კონცერტი",
+        "lemma": "კონცერტი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გამართა",
+        "lemma": "გამართა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "თეატრში",
+        "lemma": "თეატრში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "genre": "conversational",
+    "text": "მკითხველმა შეაფასა ახალი რომანი.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მკითხველმა",
+        "lemma": "მკითხველი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შეაფასა",
+        "lemma": "შეაფასა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ახალი",
+        "lemma": "ახალი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "რომანი",
+        "lemma": "რომანი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "genre": "conversational",
+    "text": "ტურისტებმა დაათვალიერეს ძველი ქალაქი.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ტურისტებმა",
+        "lemma": "ტურისტი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "PL",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დაათვალიერეს",
+        "lemma": "დაათვალიერეს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ძველი",
+        "lemma": "ძველი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ქალაქი",
+        "lemma": "ქალაქი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "genre": "conversational",
+    "text": "მატარებელი ჩამოვიდა სადგურში დროულად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მატარებელი",
+        "lemma": "მატარებელი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ჩამოვიდა",
+        "lemma": "ჩამოვიდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "სადგურში",
+        "lemma": "სადგურში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "დროულად",
+        "lemma": "დროულად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "genre": "conversational",
+    "text": "თვითმფრინავი აფრინდა აეროპორტიდან.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "თვითმფრინავი",
+        "lemma": "თვითმფრინავი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "აფრინდა",
+        "lemma": "აფრინდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "აეროპორტიდან",
+        "lemma": "აეროპორტიდან",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "genre": "conversational",
+    "text": "ბარი მდებარეობს ქალაქის ცენტრში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ბარი",
+        "lemma": "ბარი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მდებარეობს",
+        "lemma": "მდებარეობს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ქალაქის",
+        "lemma": "ქალაქის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ცენტრში",
+        "lemma": "ცენტრში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "genre": "conversational",
+    "text": "მან ბარი აიღო და მიწა დაბარა.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მან",
+        "lemma": "ბარი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ბარი",
+        "lemma": "ბარი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "აიღო",
+        "lemma": "აიღო",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "და",
+        "lemma": "და",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "მიწა",
+        "lemma": "მიწა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 6,
+        "form": "დაბარა",
+        "lemma": "დაბარა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "genre": "conversational",
+    "text": "ქალი შევიდა მაღაზიაში პურის საყიდლად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ქალი",
+        "lemma": "ქალი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "შევიდა",
+        "lemma": "შევიდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მაღაზიაში",
+        "lemma": "მაღაზიაში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "პურის",
+        "lemma": "პურის",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "საყიდლად",
+        "lemma": "საყიდლად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "genre": "conversational",
+    "text": "კაცმა გააღო კარი გასაღებით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კაცმა",
+        "lemma": "კაცი",
+        "pos": "NOUN",
+        "case": "ERG",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გააღო",
+        "lemma": "გააღო",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "კარი",
+        "lemma": "კარი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "გასაღებით",
+        "lemma": "გასაღებით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "genre": "conversational",
+    "text": "ძაღლი ყეფს ეზოს შესასვლელთან.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ძაღლი",
+        "lemma": "ძაღლი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ყეფს",
+        "lemma": "ყეფს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ეზოს",
+        "lemma": "ეზოს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "შესასვლელთან",
+        "lemma": "შესასვლელთან",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "genre": "conversational",
+    "text": "კატა სძინავს რბილ სავარძელზე.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "კატა",
+        "lemma": "კატა",
+        "pos": "NOUN",
+        "case": "DAT",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "სძინავს",
+        "lemma": "სძინავს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "რბილ",
+        "lemma": "რბილ",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სავარძელზე",
+        "lemma": "სავარძელზე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "genre": "conversational",
+    "text": "ყვავილი გაიშალა გაზაფხულზე ბაღში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ყვავილი",
+        "lemma": "ყვავილი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "გაიშალა",
+        "lemma": "გაიშალა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "გაზაფხულზე",
+        "lemma": "გაზაფხულზე",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "ბაღში",
+        "lemma": "ბაღში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "genre": "conversational",
+    "text": "მდინარე მიედინება ხეობაში სწრაფად.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მდინარე",
+        "lemma": "მდინარე",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მიედინება",
+        "lemma": "მიედინება",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "ხეობაში",
+        "lemma": "ხეობაში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სწრაფად",
+        "lemma": "სწრაფად",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "genre": "conversational",
+    "text": "მთა დაფარულია თეთრი თოვლით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "მთა",
+        "lemma": "მთა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "დაფარულია",
+        "lemma": "დაფარულია",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "თეთრი",
+        "lemma": "თეთრი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "თოვლით",
+        "lemma": "თოვლით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "genre": "conversational",
+    "text": "ზღვა წყნარია დილის საათებში.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ზღვა",
+        "lemma": "ზღვა",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "წყნარია",
+        "lemma": "წყნარია",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დილის",
+        "lemma": "დილის",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "საათებში",
+        "lemma": "საათებში",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "genre": "conversational",
+    "text": "ქარი უბერავს დასავლეთიდან.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "ქარი",
+        "lemma": "ქარი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "უბერავს",
+        "lemma": "უბერავს",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "დასავლეთიდან",
+        "lemma": "დასავლეთიდან",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "genre": "conversational",
+    "text": "თოვლი მოვიდა მთაში გუშინ ღამით.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "თოვლი",
+        "lemma": "თოვლი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "მოვიდა",
+        "lemma": "მოვიდა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "მთაში",
+        "lemma": "მთაში",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "გუშინ",
+        "lemma": "გუშინ",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 5,
+        "form": "ღამით",
+        "lemma": "ღამით",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "genre": "conversational",
+    "text": "საღამოს ოჯახი შეიკრიბა სუფრასთან.",
+    "tokens": [
+      {
+        "id": 1,
+        "form": "საღამოს",
+        "lemma": "ოჯახი",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      },
+      {
+        "id": 2,
+        "form": "ოჯახი",
+        "lemma": "ოჯახი",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 3,
+        "form": "შეიკრიბა",
+        "lemma": "შეიკრიბა",
+        "pos": "VERB",
+        "case": "-",
+        "number": "SG",
+        "person": "3"
+      },
+      {
+        "id": 4,
+        "form": "სუფრასთან",
+        "lemma": "სუფრასთან",
+        "pos": "NOUN",
+        "case": "NOM",
+        "number": "SG",
+        "person": "-"
+      }
+    ]
+  }
+]
